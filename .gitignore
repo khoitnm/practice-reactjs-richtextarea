@@ -128,3 +128,6 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# private names for scripts/check_portability.py
+.skill-lint-private-terms
